@@ -1,4 +1,3 @@
-# SaveAndRestore  
 ![image](https://github.com/user-attachments/assets/be89c805-8419-45be-b468-9471fd552530)  
   
 A simple addon to save and restore your settings. With this addon you can:  
