@@ -1,10 +1,11 @@
-![image](https://github.com/user-attachments/assets/be89c805-8419-45be-b468-9471fd552530)  
+![image](https://github.com/user-attachments/assets/a5da9b2c-738b-45c9-a44d-235acddd2b1c)  
   
 A simple addon to save and restore your settings. With this addon you can:  
 - Create a backup for the user.cfg and system.cfg files.  
 - Restore user.cfg and system.cfg files from a backup.  
 - Clear the user.cfg and system.cfg files by removal. FreeCAD will create new config files after restart.  
-- Reset all toolbars. Usefull when for example the Ribbon UI is disabled or uninstalled.  
+- Reset all toolbars. Useful when for example the Ribbon UI is disabled or uninstalled.  
+- Start FreeCAD in safe mode.
   
 ## Installation
 This addon can be installed via the Addon Manager.  
@@ -42,6 +43,9 @@ The selected config file(s) will be deleted and FreeCAD will restart immediately
 ## Restore toolbars
 To restore toolbars, click simply "Restore toolbars". All toolbars will be enabled and FreeCAD will restart immediately.  
 The interface of FreeCAD can look messy. Don't worry, after restart FreeCAD will look normal.  
+  
+## Start FreeCAD in safe mode
+To start FreeCAD in safe mode, simply click the button "Start FreeCAD in safe mode".
 
 ## Loaction of the "Save and restore" button
 You can find the "Save and restore" button in the Tools menu (Windows and Linux) or the application menu (MacOS).  
